@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Healthy Diet</title>
+  <link rel="stylesheet" href="diet.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="icon">🥗</span>
+      <h1>Daily Healthy Diet</h1>
+      <p class="tagline">Balance. Care. Consistency.</p>
+      <p class="date" id="date"></p>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <span class="progress-label" id="progressLabel">0 / 9</span>
+    </div>
+
+    <ul class="cards" id="cardList"></ul>
+
+    <div class="complete-msg" id="completeMsg">
+      🌟 Amazing! You nourished your body well today.
+    </div>
+
+    <p class="quote">I respect my body. I fuel it well. My health is my priority.</p>
+    <button class="reset-btn" id="resetBtn">Reset for Today</button>
+  </div>
+
+  <script src="diet.js"></script>
+</body>
+</html>
